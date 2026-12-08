@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#F8FAFC"/>
+  
+  <text x="80" y="80" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="bold">FitClub Pro — Design System (UI Kit)</text>
+  <text x="80" y="140" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold">1. Түстер палитрасы</text>
+  <rect x="80" y="165" width="160" height="90" rx="12" fill="#1E3A8A"/>
+  <text x="80" y="278" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="14">Primary #1E3A8A</text>
+  <rect x="270" y="165" width="160" height="90" rx="12" fill="#0D9488"/>
+  <text x="270" y="278" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="14">Active #0D9488</text>
+  <rect x="460" y="165" width="160" height="90" rx="12" fill="#0284C7"/>
+  <text x="460" y="278" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="14">Frozen #0284C7</text>
+  <rect x="650" y="165" width="160" height="90" rx="12" fill="#D97706"/>
+  <text x="650" y="278" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="14">Waitlist #D97706</text>
+
+  <text x="80" y="350" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold">2. Компоненттер (Button, Input, Workout Card)</text>
+  
+  <rect x="80" y="380" width="240" height="48" rx="8" fill="#1E3A8A"/>
+  <text x="200" y="410" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Жазылу (Primary)</text>
+
+  
+  <rect x="80" y="445" width="240" height="48" rx="8" fill="#FEF3C7"/>
+  <text x="200" y="475" fill="#B45309" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Күту парағына тұру</text>
+
+  
+  <text x="360" y="372" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Енгізу өрісі</text>
+  <rect x="360" y="380" width="340" height="48" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="376" y="410" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="15">Мұздату күндер саны (1-14)...</text>
+
+
+  <rect x="760" y="380" width="320" height="360" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="780" y="400" width="130" height="30" rx="15" fill="#CCFBF1"/>
+  <text x="845" y="420" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">14 / 15 орын бос</text>
+  <text x="780" y="470" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold">Кешкі Йога (Hatha)</text>
+  <text x="780" y="502" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="14">Жаттықтырушы: Ерлан Қасымов</text>
+  <text x="780" y="532" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="14">Уақыты: 18:00 – 19:00 • №2 Зал</text>
+  <text x="780" y="585" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold">Абонемент бойынша тегін</text>
+  
+  <rect x="780" y="625" width="280" height="46" rx="8" fill="#1E3A8A"/>
+  <text x="920" y="654" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Сабаққа жазылу</text>
+
+
+</svg>

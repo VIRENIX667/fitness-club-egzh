@@ -1,0 +1,19 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+Person(client, "Клиент / Жаттықтырушы")
+Person(admin, "Әкімші")
+
+System_Boundary(fitclub, "FitClub Pro System") {
+  Container(mobile, "Mobile App", "Flutter", "QR-пропуск, абонементті мұздату, сабаққа жазылу")
+  Container(web, "Admin Web Panel", "React", "Кесте құру, тарифтерді баптау")
+  Container(api, "Backend API", "Python FastAPI", "Бизнес-логика, State паттерні, Waitlist кезегі, Cron авто-разморозка")
+  ContainerDb(db, "Database", "PostgreSQL", "Пайдаланушылар, абонементтер, жазылулар және кезек")
+}
+
+Rel(client, mobile, "Қолданады")
+Rel(admin, web, "Қолданады")
+Rel(mobile, api, "JSON / REST API")
+Rel(web, api, "JSON / REST API")
+Rel(api, db, "SQL сұраулар", "TCP/5432")
+@enduml

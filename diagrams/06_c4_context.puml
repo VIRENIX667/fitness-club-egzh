@@ -1,0 +1,18 @@
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+Person(client, "Клиент", "Абонемент сатып алады, мұздатады, сабаққа жазылады")
+Person(trainer, "Жаттықтырушы", "Топ тізімін және кезекті бақылайды")
+Person(admin, "Әкімші", "Тарифтер мен кестені басқарады")
+
+System(fitclub, "FitClub Pro System", "Фитнес-клуб абонементтері мен жаттығуларды басқару жүйесі")
+
+System_Ext(kaspi, "Kaspi Pay / Эквайринг", "Онлайн төлемдерді өңдеу")
+System_Ext(firebase, "Firebase Cloud Messaging", "Кезек жылжығанда Push-хабарлама жіберу")
+
+Rel(client, fitclub, "Қолданады", "HTTPS / Mobile App")
+Rel(trainer, fitclub, "Қолданады", "HTTPS / Mobile App")
+Rel(admin, fitclub, "Басқарады", "HTTPS / Web")
+Rel(fitclub, kaspi, "Төлем сұрауы", "REST API")
+Rel(fitclub, firebase, "Push жіберу", "API")
+@enduml

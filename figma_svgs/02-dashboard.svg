@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#F8FAFC"/>
+  
+  <rect x="0" y="0" width="1440" height="72" fill="#FFFFFF"/>
+  <line x1="0" y1="72" x2="1440" y2="72" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="44" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="bold">FitClub Pro</text>
+  <text x="690" y="43" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Менің абонементім</text>
+  <text x="880" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Тарифтер</text>
+  <text x="995" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Топтық кесте</text>
+  <text x="1145" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Жаттықтырушы</text>
+  <text x="1310" y="43" fill="#EF4444" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Шығу</text>
+
+  <text x="80" y="135" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold">Жеке кабинет — Әлия Маратова</text>
+
+  <rect x="80" y="170" width="780" height="340" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="115" y="205" width="140" height="34" rx="17" fill="#CCFBF1"/>
+  <text x="185" y="227" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Белсенді (Active)</text>
+  <text x="115" y="285" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold">Тариф: «Оптима» (3 ай шексіз)</text>
+  <text x="115" y="325" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16">Басталу күні: 08.12.2026   •   Аяқталу күні: 08.03.2027</text>
+  <text x="115" y="362" fill="#0284C7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Қолжетімді «мұздату» қоры: 14 күн қалды</text>
+  
+  <rect x="115" y="415" width="260" height="52" rx="8" fill="#0284C7"/>
+  <text x="245" y="447" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Абонементті мұздату</text>
+
+  
+  <rect x="395" y="415" width="240" height="52" rx="8" fill="#1E3A8A"/>
+  <text x="515" y="447" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Тарифті ұзарту</text>
+
+
+  <rect x="890" y="170" width="470" height="340" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="1125" y="215" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle">Клубқа кіру QR-коды</text>
+  <rect x="1015" y="240" width="220" height="190" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1125" y="330" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">[ QR-PASS ]</text>
+  <text x="1125" y="358" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13" text-anchor="middle">TOKEN: FIT-2026-8849</text>
+  <text x="1125" y="468" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Турникетке жақындатыңыз</text>
+
+  <rect x="80" y="535" width="1280" height="230" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="115" y="580" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold">Менің алдағы жаттығуларым</text>
+  <rect x="115" y="605" width="580" height="125" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="140" y="642" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold">Кешкі Йога • Бүгін 18:00</text>
+  <text x="140" y="672" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Мәртебесі: Расталды (Confirmed)</text>
+  <text x="140" y="702" fill="#EF4444" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Жазылудан бас тарту</text>
+
+  <rect x="725" y="605" width="600" height="125" rx="12" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="750" y="642" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="bold">CrossFit Intensive • Бүгін 19:30</text>
+  <text x="750" y="672" fill="#B45309" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Мәртебесі: Күту парағында №2 (Орын босаса автоматты қосылады)</text>
+  <text x="750" y="702" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Кезектен шығу</text>
+
+</svg>

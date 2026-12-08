@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="900" fill="#F8FAFC"/>
+  
+  <rect x="0" y="0" width="1440" height="72" fill="#FFFFFF"/>
+  <line x1="0" y1="72" x2="1440" y2="72" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="44" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="bold">FitClub Pro</text>
+  <text x="690" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Менің абонементім</text>
+  <text x="880" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Тарифтер</text>
+  <text x="995" y="43" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Топтық кесте</text>
+  <text x="1145" y="43" fill="#1E3A8A" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">Жаттықтырушы</text>
+  <text x="1310" y="43" fill="#EF4444" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Шығу</text>
+
+  <text x="80" y="135" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold">Жаттықтырушы панелі — CrossFit Intensive (19:30)</text>
+  <rect x="80" y="170" width="820" height="560" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="110" y="215" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="bold">Негізгі құрам (15 / 15 орын)</text>
+  <rect x="100" y="235" width="780" height="44" rx="8" fill="#F1F5F9"/>
+  <text x="115" y="262" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold">№</text>
+  <text x="170" y="262" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold">Клиенттің аты-жөні</text>
+  <text x="410" y="262" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold">Телефон</text>
+  <text x="610" y="262" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold">Мәртебесі</text>
+  
+  <line x1="100" y1="332" x2="880" y2="332" stroke="#F1F5F9"/>
+  <text x="115" y="312" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="15">1</text>
+  <text x="170" y="312" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Асанов Дәурен</text>
+  <text x="410" y="312" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="15">+7 701 111-22-33</text>
+  <text x="610" y="312" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Қатысуда</text>
+
+  <line x1="100" y1="402" x2="880" y2="402" stroke="#F1F5F9"/>
+  <text x="115" y="382" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="15">2</text>
+  <text x="170" y="382" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Нұрланова Сәуле</text>
+  <text x="410" y="382" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="15">+7 705 444-55-66</text>
+  <text x="610" y="382" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Қатысуда</text>
+
+  <line x1="100" y1="472" x2="880" y2="472" stroke="#F1F5F9"/>
+  <text x="115" y="452" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="15">3</text>
+  <text x="170" y="452" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">Бекболатов Арман</text>
+  <text x="410" y="452" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="15">+7 777 888-99-00</text>
+  <text x="610" y="452" fill="#DC2626" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">Бас тартты → Орын босады</text>
+
+
+  <rect x="930" y="170" width="430" height="560" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="965" y="215" fill="#B45309" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="bold">Күту парағы (Waitlist)</text>
+  <rect x="965" y="245" width="360" height="110" rx="12" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="985" y="280" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold">№1. Төлегенов Мақсат</text>
+  <text x="985" y="308" fill="#0D9488" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">Автоматты түрде негізгі топқа ауыстырылды!</text>
+  <text x="985" y="334" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="12">Push-хабарлама жіберілді (17:42)</text>
+
+  <rect x="965" y="375" width="360" height="95" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="985" y="410" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold">№2. Әлия Маратова</text>
+  <text x="985" y="440" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="13">Кезекте күтуде (17:45-те қосылды)</text>
+
+  
+  <rect x="965" y="635" width="360" height="50" rx="8" fill="#1E3A8A"/>
+  <text x="1145" y="666" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Қатысуды белгілеуді сақтау</text>
+
+
+</svg>

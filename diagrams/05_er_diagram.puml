@@ -1,0 +1,90 @@
+@startuml
+entity users {
+  * user_id : INT <<PK>>
+  --
+  full_name : VARCHAR
+  phone : VARCHAR
+  role : VARCHAR
+}
+
+entity clients {
+  * client_id : INT <<PK, FK>>
+  --
+  birth_date : DATE
+  qr_token : VARCHAR
+}
+
+entity trainers {
+  * trainer_id : INT <<PK, FK>>
+  --
+  specialization : VARCHAR
+  experience_years : INT
+}
+
+entity tariff_plans {
+  * tariff_id : INT <<PK>>
+  --
+  title : VARCHAR
+  duration_days : INT
+  max_freeze_days : INT
+  price : DECIMAL
+}
+
+entity subscriptions {
+  * subscription_id : INT <<PK>>
+  --
+  * client_id : INT <<FK>>
+  * tariff_id : INT <<FK>>
+  start_date : DATE
+  end_date : DATE
+  remaining_freeze_days : INT
+  status : VARCHAR
+}
+
+entity freeze_history {
+  * freeze_id : INT <<PK>>
+  --
+  * subscription_id : INT <<FK>>
+  freeze_start : DATE
+  freeze_end : DATE
+  days_used : INT
+}
+
+entity workout_classes {
+  * class_id : INT <<PK>>
+  --
+  * trainer_id : INT <<FK>>
+  title : VARCHAR
+  start_time : TIMESTAMP
+  room : VARCHAR
+  max_capacity : INT
+}
+
+entity bookings {
+  * booking_id : INT <<PK>>
+  --
+  * class_id : INT <<FK>>
+  * client_id : INT <<FK>>
+  status : VARCHAR
+}
+
+entity waitlist {
+  * waitlist_id : INT <<PK>>
+  --
+  * class_id : INT <<FK>>
+  * client_id : INT <<FK>>
+  joined_at : TIMESTAMP
+  status : VARCHAR
+}
+
+users ||--o| clients
+users ||--o| trainers
+clients ||--o{ subscriptions
+tariff_plans ||--o{ subscriptions
+subscriptions ||--o{ freeze_history
+trainers ||--o{ workout_classes
+workout_classes ||--o{ bookings
+clients ||--o{ bookings
+workout_classes ||--o{ waitlist
+clients ||--o{ waitlist
+@enduml

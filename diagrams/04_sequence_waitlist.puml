@@ -1,0 +1,27 @@
+@startuml
+actor "Клиент А (Босатушы)" as CA
+participant "BookingService" as BS
+database "PostgreSQL" as DB
+participant "WaitlistService" as WS
+participant "NotificationService" as NS
+actor "Клиент Б (Кезектегі №1)" as CB
+
+CA -> BS : cancelBooking(bookingId)
+activate BS
+BS -> DB : UPDATE bookings SET status='Cancelled'
+DB --> BS : OK
+BS -> WS : processNextInQueue(classId)
+activate WS
+WS -> DB : SELECT * FROM waitlist WHERE class_id=X AND status='Waiting' ORDER BY joined_at ASC LIMIT 1
+DB --> WS : Client B (waitlist_id=10)
+WS -> DB : INSERT INTO bookings (class_id, client_id, status='Confirmed')
+WS -> DB : UPDATE waitlist SET status='Promoted' WHERE waitlist_id=10
+DB --> WS : Transaction Committed
+WS -> NS : sendPush(Client B, "Орын босады! Сіз жаттығуға жазылдыңыз")
+activate NS
+NS --> CB : Push-хабарлама
+deactivate NS
+deactivate WS
+BS --> CA : Жазылу сәтті тоқтатылды
+deactivate BS
+@enduml
